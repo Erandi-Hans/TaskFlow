@@ -19,37 +19,39 @@
         <p>Plan,track and organize team engineering deliverables and backlog items.</p>
         <hr>
         </div>
+        <div class="api-badge">
+        <span class="status-dot"></span>
+        <span>REST API: Connected</span>
+      </div>
     </header>
     <!--Summary Cards -->
-    <section class="summary_grid">
-
-        <div class="start_card">
-            <div class="start_label">Total Tasks</div>
-            <div class="start_bottom">
-                <h2 id="total_count">0</h2>
-                <span class="start_note">All items</span>
-            </div>
+    <!-- 2. Summary Cards (3 Columns) -->
+    <section class="summary-grid">
+      <div class="stat-card">
+        <span class="stat-label">TOTAL TASKS</span>
+        <div class="stat-bottom">
+          <h2 id="total-count">0</h2>
+          <span class="stat-note">All items</span>
         </div>
+      </div>
 
-        <div class="start_card">
-            <div class="start_label">Pending</div>
-            <div class="start_bottom">
-                <h2 id="total_count">0</h2>
-                <span class="start_note">In progress</span>
-            </div>
+      <div class="stat-card">
+        <span class="stat-label">PENDING</span>
+        <div class="stat-bottom">
+          <h2 id="pending-count">0</h2>
+          <span class="stat-note">In progress</span>
         </div>
+      </div>
 
-        <div class="start_card">
-            <div class="start_label">Completed</div>
-            <div class="start_bottom">
-                <h2 id="total_count">0</h2>
-                <span class="start_note">0% rate</span>
-            </div>
+      <div class="stat-card">
+        <span class="stat-label">COMPLETED</span>
+        <div class="stat-bottom">
+          <h2 id="completed-count">0</h2>
+          <span id="completion-rate" class="stat-note">0% rate</span>
         </div>
-       
-         
-
+      </div>
     </section>
+
     <!--Task Input Bar -->
     <!--Filter & Search Bar -->
     <!--Task List  -->

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Workspace Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
+</head>
+<body>
+<main class="container">
+    <!--Header Bar -->
+    <header>
+        <div>
+        <h1>Workspace Tasks</h1>
+        <p>Plan,track and organize team engineering deliverables and backlog items.</p>
+        <hr>
+        </div>
+    </header>
+    <!--Summary Cards -->
+    <section class="summary_grid">
+
+        <div class="start_card">
+            <div class="start_label">Total Tasks</div>
+            <div class="start_bottom">
+                <h2 id="total_count">0</h2>
+                <span class="start_note">All items</span>
+            </div>
+        </div>
+
+        <div class="start_card">
+            <div class="start_label">Pending</div>
+            <div class="start_bottom">
+                <h2 id="total_count">0</h2>
+                <span class="start_note">In progress</span>
+            </div>
+        </div>
+
+        <div class="start_card">
+            <div class="start_label">Completed</div>
+            <div class="start_bottom">
+                <h2 id="total_count">0</h2>
+                <span class="start_note">0% rate</span>
+            </div>
+        </div>
+       
+         
+
+    </section>
+    <!--Task Input Bar -->
+    <!--Filter & Search Bar -->
+    <!--Task List  -->
+
+    
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="api/tasks.js"></script>
+    </main>
+</body>
+</html>
